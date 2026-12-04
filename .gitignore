@@ -1,0 +1,18 @@
+# Private: these hold your API keys or YouTube login. Never commit them.
+.env
+cookies.txt
+.clipmaster/
+
+# Made on your PC when you run ClipMaster
+.venv/
+output/
+__pycache__/
+*.pyc
+.gradio/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

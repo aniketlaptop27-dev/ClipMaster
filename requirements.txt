@@ -1,0 +1,8 @@
+yt-dlp[default]>=2025.11.12  # [default] adds the YouTube JS solver scripts
+deno>=2.0                  # JavaScript runtime yt-dlp needs for YouTube (age-restricted / signed-in downloads)
+faster-whisper>=1.1.0
+opencv-python-headless>=4.9,<5
+numpy>=1.24
+gradio>=6.0,<7          # the ClipMaster app window
+playwright>=1.48        # "Sign in to YouTube" window (uses your installed Chrome or Edge)
+anthropic>=0.40         # optional: Claude as highlight picker
